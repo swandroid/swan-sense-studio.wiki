@@ -12,3 +12,5 @@ By adding multiple sensors, it became clear that taking a single value is not sc
 * _Provide implementation for Evaluation Engine Application_
 
 ## Specifications
+The format of data for the following function calls(value parameter):  
+`AbstractSwanSensor.putValueTrimSize(final String valuePath, final String id, final long now, final Object value):`
