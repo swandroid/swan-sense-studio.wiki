@@ -32,10 +32,10 @@ The recommended format for each type of sensor:
 3. Multiple Sensor, Single Value(Beacon Distance):
     * Use BeaconDiscoverySensor to get a list beaconIDs: `self@beacon_discovery:ibeaconuuid{ANY, 10}`. Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
     * Register individual expressions with one valuepath for each BeaconID:      
-       *`beaconID@beaconDistance:distance{ANY,1000}`
+       * `beaconID@beaconDistance:distance{ANY,1000}`
 
 4. Multiple Sensor, Multiple Values(sensor name = Beacon Accelerometer):
-    * Use BeaconDiscoverySensor to get a list beaconIDs: self@beacon_discovery:ibeaconuuid{ANY, 10}. Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
+    * Use BeaconDiscoverySensor to get a list beaconIDs: `self@beacon_discovery:ibeaconuuid{ANY, 10}.` Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
     * Register individual expressions with individual valuepaths for each BeaconID: 
-         * beaconID@beacon_movement:x{ANY,1000}
-         * beaconID@beacon_movement:y{ANY,1000}
+         * `beaconID@beacon_movement:x{ANY,1000}`
+         * `beaconID@beacon_movement:y{ANY,1000}`
