@@ -16,3 +16,7 @@
 
 [SWAN Extended Tutorial] (https://github.com/swandroid/swan-sense/blob/master/docs/Extended%20SWAN%20Tutorial.pdf)
 
+[PhD Thesis - A platform for Disaster Management] (http://www.cs.vu.nl/~bal/NickPalmer-PhD-thesis.pdf)
+
+[PhD Thesis - Programming Frameworks for Distributed Smartphone Computing] (http://dare.ubvu.vu.nl/bitstream/handle/1871/50612/dissertation.pdf?sequence=1)
+
