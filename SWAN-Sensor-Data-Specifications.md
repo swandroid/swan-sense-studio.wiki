@@ -12,5 +12,29 @@ By adding multiple sensors, it became clear that taking a single value is not sc
 * _Provide implementation for Evaluation Engine Application_
 
 ## Specifications
-The format of data for the following function calls(value parameter):  
-`AbstractSwanSensor.putValueTrimSize(final String valuePath, final String id, final long now, final Object value):`
+Changing the current structures used in Swan for handling sensor data will most likely have a domino effect, causing the framework to break in many places, which will be very difficult to fix. 
+
+My solution for this problem is to create a meta structure, let's call it SwanNode, that can embody many types of sensors. Therefore, a beacon will be represented as a SwanNode having multiple sensors, instead of being represented as a sensor itself. The same goes for smartwatches and other types of devices.
+
+By doing so, we wrap the current functionality of Swan instead of changing it, which in my opinion will be easier to implement and will make Swan more customizable in the long term.
+
+### Tentative Representation in Swan-song
+The recommended format for each type of sensor:
+
+1. Single Sensor Single Value(sensor name = stepcounter):
+   * Register an expression: self@stepcounter:steps{ANY, 1000}
+   * Sensor Implementation: Use putTrimValue() with a single value
+
+2.  Single Sensor, Multiple Values(sensor name =accelerometer):
+Register an expression with value path: self@accelerometer:x{ANY, 1000}
+Use putTrimValue() with a single value
+
+3. Multiple Sensor, Single Value(Beacon Distance):
+    * Use BeaconDiscoverySensor to get a list beaconIDs: self@beacon_discovery:ibeaconuuid{ANY, 10}. Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
+    * Register individual expressions with one valuepath for each BeaconID: beaconID@beaconDistance:distance{ANY,1000}
+
+4. Multiple Sensor, Multiple Values(sensor name = Beacon Accelerometer):
+    * Use BeaconDiscoverySensor to get a list beaconIDs: self@beacon_discovery:ibeaconuuid{ANY, 10}. Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
+    * Register individual expressions with individual valuepaths for each BeaconID: 
+         * beaconID@beacon_movement:x{ANY,1000}
+         * beaconID@beacon_movement:y{ANY,1000}
