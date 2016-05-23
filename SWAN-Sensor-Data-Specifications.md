@@ -22,16 +22,17 @@ By doing so, we wrap the current functionality of Swan instead of changing it, w
 The recommended format for each type of sensor:
 
 1. Single Sensor Single Value(sensor name = stepcounter):
-   * Register an expression: self@stepcounter:steps{ANY, 1000}
-   * Sensor Implementation: Use putTrimValue() with a single value
+   * Register an expression: `self@stepcounter:steps{ANY, 1000}`
+   * Sensor Implementation: Use `putTrimValue()` with a single value
 
-2.  Single Sensor, Multiple Values(sensor name =accelerometer):
-Register an expression with value path: self@accelerometer:x{ANY, 1000}
-Use putTrimValue() with a single value
+2.  Single Sensor, Multiple Values(sensor name = accelerometer):
+    * Register an expression with value path: `self@accelerometer:x{ANY, 1000}`
+    * Sensor Implementation: Use `putTrimValue()` with a single value
 
 3. Multiple Sensor, Single Value(Beacon Distance):
-    * Use BeaconDiscoverySensor to get a list beaconIDs: self@beacon_discovery:ibeaconuuid{ANY, 10}. Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
-    * Register individual expressions with one valuepath for each BeaconID: beaconID@beaconDistance:distance{ANY,1000}
+    * Use BeaconDiscoverySensor to get a list beaconIDs: `self@beacon_discovery:ibeaconuuid{ANY, 10}`. Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
+    * Register individual expressions with one valuepath for each BeaconID:      
+       *`beaconID@beaconDistance:distance{ANY,1000}`
 
 4. Multiple Sensor, Multiple Values(sensor name = Beacon Accelerometer):
     * Use BeaconDiscoverySensor to get a list beaconIDs: self@beacon_discovery:ibeaconuuid{ANY, 10}. Note this expressions can not be evaluated by Evaluation Engine, because it outputs an array instead of a single value
