@@ -13,3 +13,12 @@ Starting from 7 June 2016, the swanLakeActivity code was split into:
 After the code was split in multiple libraries, some import names changed:
 * For swansong imports:`import interdroid.swan.swansong.* -> interdroid.swancore.swansong`
 * Certain classes from swan: `import interdroid.swan.ExpressionManager -> import interdroid.swancore.swanmain.ExpressionManager`
+
+### Using jcenter() instead of jars in your applications
+Before, we had to manually add the following jar in your application's build.gradle:
+`compile files('libs/antlr-3.4-complete-no-antlrv2.jar')
+ compile files('libs/swan-song.jar')
+ compile files('libs/swan.jar')`
+
+this is no longer the case, we uploaded the jars on jcenter(). Use this instead:
+`compile 'interdroid.swancore.swanmain:swaninterface:1.0.0'`
