@@ -7,6 +7,8 @@
 ## Technical Documentation
 [SWAN Sensor Data Specifications](https://github.com/swandroid/swan-sense-studio/wiki/SWAN-Sensor-Data-Specifications)
 
+[New Project Structure: 7 July 2016](https://github.com/swandroid/swan-sense-studio/wiki/New-Library-Package-Names-and-Migration)
+
 ## Useful Resources
 [SWAN Introduction](https://github.com/swandroid/swan-sense/blob/master/docs/SWAN-intro.pdf)
 
