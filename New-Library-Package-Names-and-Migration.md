@@ -22,3 +22,6 @@ Before, we had to manually add the following jar in your application's build.gra
 
 this is no longer the case, we uploaded the jars on jcenter(). Use this instead:
 `compile 'interdroid.swancore.swanmain:swaninterface:1.0.0'`
+
+## Example
+A working example is SwanMonitor. Please check last commits for changes.
