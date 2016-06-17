@@ -9,6 +9,8 @@
 
 [New Project Structure: 7 July 2016](https://github.com/swandroid/swan-sense-studio/wiki/New-Library-Package-Names-and-Migration)
 
+[Managing swaninterface and swansong libraries](https://github.com/swandroid/swan-sense-studio/wiki/Managing-swaninterface-and-swansong-jcenter%28%29-libraries)
+
 ## Useful Resources
 [SWAN Introduction](https://github.com/swandroid/swan-sense/blob/master/docs/SWAN-intro.pdf)
 
