@@ -1,5 +1,5 @@
 ## Introduction
-SwanInterface and Swansong libraries are used by applications which want to access SWAN. They are included in the github, but also present in the jcenter() android repository for easy access
+`swaninterface` and `swansong` libraries are used by applications which want to access SWAN. They are included in the github, but also present in the jcenter() android repository for easy access
 
 
 ## Managing library versions
