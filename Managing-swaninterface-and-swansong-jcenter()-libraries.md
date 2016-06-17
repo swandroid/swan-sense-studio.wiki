@@ -21,6 +21,15 @@ Then you add something like this:
 > bintray.apikey=<bintray_api>  
 > bintray.gpg.password=<password for user swan>   
 
+Ask developers for swan account password and api key.
+
+After you set your credentials, you can run the scripts:
+* Open Android Studio
+* Go to Terminal and execute
+* ./gradlew swansong:bintrayUpload
+* ./gradlew swaninterface:bintrayUpload
+* Alternatively, the gradlew and gradlew.bat is always in the project root folder
+
 
 
  
