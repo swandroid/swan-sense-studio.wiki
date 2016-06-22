@@ -15,12 +15,12 @@ After the code was split in multiple libraries, some import names changed:
 * Classes from swan interface: `import interdroid.swan.ExpressionManager -> import interdroid.swancore.swanmain.ExpressionManager`
 
 ### Using jcenter() instead of jars in your applications
-Before, we had to manually add the following jar in your application's build.gradle:
-`compile files('libs/antlr-3.4-complete-no-antlrv2.jar')
- compile files('libs/swan-song.jar')
- compile files('libs/swan.jar')`
+Before, we had to manually add the following jar in your application's build.gradle:  
+`compile files('libs/antlr-3.4-complete-no-antlrv2.jar')`  
+` compile files('libs/swan-song.jar')`  
+`compile files('libs/swan.jar')`  
 
-this is no longer the case, we uploaded the jars on jcenter(). Use this instead:
+this is no longer the case, we uploaded the jars on jcenter(). Use this instead:  
 `compile 'interdroid.swancore.swanmain:swaninterface:1.0.0'`
 
 ## Example
