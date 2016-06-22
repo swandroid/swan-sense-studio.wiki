@@ -23,5 +23,10 @@ Before, we had to manually add the following jar in your application's build.gra
 this is no longer the case, we uploaded the jars on jcenter(). Use this instead:  
 `compile 'interdroid.swancore.swanmain:swaninterface:1.0.0'`
 
+If you want to have the newest version of swan interface you can also add something like this:
+`compile 'interdroid.swancore.swanmain:swaninterface:1.+`
+
+The statement will take the newest version of swaninterface with major version 1
+
 ## Example
 A working example is SwanMonitor. Please check last commits for changes.
