@@ -10,6 +10,9 @@ Initially both libraries started with version 1.0
 
 !! Failing to increase the version numbers after changes will make gradle think that it has the correct version, when it only has the old version
 
+If you want to update `swansong` or `swaninterface`, go to their respective `build.gradle` files and update the library version. For example, if you want to change from `1.0.0` to `1.0.1`, please write the below command:
+>libraryVersion = '1.0.1' 
+
 ## Development configuration
 If you make changes to the swaninterface and swansong modules, you need to push them to the jcenter() as well.
 Before calling the script, you need to set this values in the `local.properties` that you can find in your project structure when you open it with android studio:
